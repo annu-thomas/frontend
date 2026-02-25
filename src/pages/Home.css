@@ -1,0 +1,51 @@
+/* Full page container */
+.home-page {
+  min-height: 100vh;          /* full screen height */
+  width: 100vw;               /* full screen width */
+  background-color: #f5f7f6;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;    /* vertical centering */
+
+  padding: 40px;
+  box-sizing: border-box;
+}
+
+/* Title */
+.main-title {
+  color: #2e7d32;
+  font-size: 36px;
+  margin-bottom: 50px;
+  text-align: center;
+}
+
+/* Cards container */
+.roles-container {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* Individual card */
+.role-card {
+  background: white;
+  width: 300px;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.role-card h3 {
+  color: #2e7d32;
+  margin-bottom: 10px;
+}
+
+.role-card p {
+  color: #555;
+  font-size: 15px;
+}
